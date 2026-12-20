@@ -8,4 +8,6 @@ Two Pointers
 Hashing
 Stack & Queue Problems
 Linked List Algorithms
+
+This repo includes logic and examples related to it
 Alot been coming........................
